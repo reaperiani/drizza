@@ -1,6 +1,10 @@
-# drizza / Drizza Calibrator
+# Drizza
 
-JUCE/CMake suite for room EQ correction.
+[Official website — beta downloads and visual guide](https://www.glstudio.eu/drizza/) · [Video walkthrough (Italian)](https://youtu.be/cQt11pMCh0A)
+
+Measure your room with a measurement microphone, export a correction profile, and load it in your DAW.
+
+![Drizza visual guide cover, showing two speakers and a measurement microphone at the listening position](docs/images/drizza-visual-guide.png)
 
 - `drizza`: VST3 zero-latency parametric EQ that loads a text JSON profile.
 - `Drizza Calibrator`: standalone + VST3 calibration tool that exports filtered brown noise WAV, `drizza-profile.json`, Equalizer APO TXT, and VoiceMeeter BUSEQ XML.
@@ -29,6 +33,8 @@ On Windows, the build copies VST3 bundles to the system VST3 folder after compil
 - Brown noise WAV: stereo, 30 s, -12 dBFS peak, 200 ms fade, HPF 25 Hz / LPF 18 kHz
 
 ## Workflow
+
+![Drizza Calibrator standalone app with measurement controls and export buttons](docs/images/drizza-calibrator.png)
 
 1. Open `Drizza Calibrator` standalone or VST3.
 2. Select ASIO/WASAPI devices from the JUCE standalone audio settings when using the standalone app.
